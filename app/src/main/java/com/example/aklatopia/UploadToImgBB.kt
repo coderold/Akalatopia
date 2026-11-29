@@ -23,7 +23,7 @@ fun uploadImageToImgbb(context: Context, imageUri: Uri, onSuccess: (String) -> U
 
         val client = OkHttpClient()
         val requestBody = FormBody.Builder()
-            .add("key", "61b2a5b1b4c41f12188cd7e66af08d05")
+            .add("key", BuildConfig.IMGBB_API_KEY) // TODO: set IMGBB_API_KEY in local.properties
             .add("image", encodedImage)
             .build()
 

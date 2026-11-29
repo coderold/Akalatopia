@@ -59,7 +59,7 @@ object SupabaseUser {
                 userName = generatedUserName,
                 bio = "Add A Bio",
                 avatar = supabaseUser.userMetadata?.get("avatar_url")?.jsonPrimitive?.content ?:
-                "https://dfopdqypqyqnrgpbjkpq.supabase.co/storage/v1/object/public/users-avatar//user1_profile.jpg"
+                BuildConfig.SUPABASE_DEFAULT_AVATAR_URL // TODO: set SUPABASE_DEFAULT_AVATAR_URL in local.properties
             )
             SupabaseClient.newUser(newUser)
         }

@@ -41,17 +41,6 @@ class FirebaseReviewVM: ViewModel(){
         getReviewsRT()
     }
 
-//    fun getReviews(){
-//        ref
-//            .get()
-//            .addOnCompleteListener {task ->
-//                task.result.getValue<Lists<Review>>()?.let {
-//                    reviews.clear()
-//                    reviews.addAll(it)
-//                }
-//            }
-//    }
-
     private fun getReviewsRT() {
         ref.addValueEventListener(object : ValueEventListener {
             override fun onDataChange(snapshot: DataSnapshot

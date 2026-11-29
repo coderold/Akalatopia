@@ -56,7 +56,7 @@ fun GoogleSignInButton(navHostController: NavHostController) {
 
         val googleIdOption: GetGoogleIdOption = GetGoogleIdOption.Builder()
             .setFilterByAuthorizedAccounts(false)
-            .setServerClientId("1093043927629-9uubekfeggbnjs3qa2dd37e7h333h52h.apps.googleusercontent.com")
+            .setServerClientId(BuildConfig.GOOGLE_WEB_CLIENT_ID) // TODO: set GOOGLE_WEB_CLIENT_ID in local.properties
             .setNonce(hashedNonce) // Provide the nonce if you have one
             .build()
 
