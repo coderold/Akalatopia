@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. The app uses Compose theming (AklatopiaTheme),
+         so this only needs to satisfy the Activity window background. -->
+    <style name="Theme.Aklatopia" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

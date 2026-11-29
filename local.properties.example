@@ -1,0 +1,18 @@
+# Copy this file to local.properties and fill in your values.
+# local.properties is gitignored and must never be committed.
+
+# Android SDK path (set by Android Studio automatically)
+sdk.dir=/path/to/your/Android/Sdk
+
+# Supabase
+SUPABASE_URL=https://your-project-id.supabase.co
+SUPABASE_ANON_KEY=your-supabase-anon-key
+
+# Google OAuth Web Client ID (from Google Cloud Console → Credentials)
+GOOGLE_WEB_CLIENT_ID=your-web-client-id.apps.googleusercontent.com
+
+# ImgBB (https://api.imgbb.com/)
+IMGBB_API_KEY=your-imgbb-api-key
+
+# Supabase Storage — default avatar URL for Google sign-in users with no avatar
+SUPABASE_DEFAULT_AVATAR_URL=https://your-project-id.supabase.co/storage/v1/object/public/users-avatar/default.jpg

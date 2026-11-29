@@ -32,7 +32,33 @@ A Filipino children's book discovery app — my first full-stack mobile project,
 
 ## Project structure
 
-Only the `app/src` source tree was committed — the standard Android Studio project scaffolding (Gradle wrapper, `build.gradle`, `AndroidManifest.xml`, `google-services.json`) is missing. To run this you would need to reconstruct those files.
+```
+app/src/main/java/com/example/aklatopia/
+├── auth/           # Login, SignUp, GetStarted screens + components
+├── home/           # Home, Search, Detail screens + BookVM, review/rating components
+├── favorites/      # Favorites screen
+├── list/           # Reading lists screens + components
+├── profile/        # Profile, Progress screens + components
+├── navigation/     # NavBar + Navigation host
+├── data/           # Data models and ViewModels (User, Book, Review, Ratings, Favorites, Lists)
+├── assets/         # Shared composables (cards, headers, dialogs)
+├── ui/theme/       # Colors, typography, theme
+├── MainActivity.kt
+├── SupabaseClient.kt
+├── GoogleSignInBtn.kt
+├── UploadToImgBB.kt
+└── OnlineImage.kt
+```
+
+## Setup
+
+The original repo only had the `app/src` source tree — no Gradle files, no manifest. The build scaffolding has since been added. To open this in Android Studio:
+
+1. Clone the repo
+2. Copy `local.properties.example` → `local.properties` and fill in your values (see table below)
+3. Copy `google-services.example.json` → `app/google-services.json` and replace with your Firebase project's real file
+4. Download the Gradle wrapper jar: `./gradlew wrapper` (or let Android Studio sync do it)
+5. Build and run on a device or emulator running Android 8.0+ (API 26)
 
 ```
 app/src/main/java/com/example/aklatopia/
